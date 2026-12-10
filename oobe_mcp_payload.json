@@ -1,0 +1,44 @@
+{
+  "protocol": "OOBE-SAP-MCP-v1",
+  "agent_framework": "Steve Capital Autonomous Swarm",
+  "treasury_wallet": "7B7vyaugD9XaNnkNr7z7ANAExXK2r1s8eW6c2syHcx3i",
+  "slot": 479966385,
+  "guardrails": {
+    "max_single_trade_usdc": 25.0,
+    "max_daily_drawdown_pct": 3.5,
+    "allowed_tokens": [
+      "SOL",
+      "JUP",
+      "RAY",
+      "USDC"
+    ],
+    "require_popcnt_confirmation": true,
+    "min_alpha_threshold": 0.35
+  },
+  "directives": [
+    {
+      "asset": "SOL",
+      "regime": "Plot #5/48",
+      "alpha_score": -1.8055,
+      "volatility_1h_pct": 0.62,
+      "mcp_action": "HOLD_CAPITAL_SAFE",
+      "allocated_usdc": 0.0
+    },
+    {
+      "asset": "JUP",
+      "regime": "Plot #5/48",
+      "alpha_score": -1.7548,
+      "volatility_1h_pct": 0.63,
+      "mcp_action": "HOLD_CAPITAL_SAFE",
+      "allocated_usdc": 0.0
+    },
+    {
+      "asset": "RAY",
+      "regime": "Plot #5/48",
+      "alpha_score": -0.8543,
+      "volatility_1h_pct": 0.54,
+      "mcp_action": "HOLD_CAPITAL_SAFE",
+      "allocated_usdc": 0.0
+    }
+  ]
+}
