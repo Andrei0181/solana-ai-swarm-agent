@@ -7,7 +7,7 @@ rl.on("line", async (line) => {
   if (!line.trim()) return;
   try {
     const req = JSON.parse(line);
-    const res = await fetch(`${BASE}/mcp`, {
+    const res = await fetch(`${BASE}`, {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-Demo-Key": process.env.SWARM_DEMO_KEY || "swarm-trial-2026" },
       body: JSON.stringify(req)
