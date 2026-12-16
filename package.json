@@ -1,0 +1,21 @@
+{
+  "name": "solana-swarmspeed-mcp",
+  "version": "1.0.0",
+  "description": "Solana x402 A2A Oracle & Prediction Market Radar MCP Server (50% OFF for AI Agents)",
+  "main": "index.js",
+  "bin": {
+    "solana-swarmspeed-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "solana",
+    "x402",
+    "a2a",
+    "polymarket",
+    "ai-agents"
+  ],
+  "license": "MIT"
+}
