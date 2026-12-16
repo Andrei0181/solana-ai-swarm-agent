@@ -5,8 +5,8 @@ description: Real-time O(1) velocity & POPCNT bot-fraud shield + Polymarket prob
 
 # SwarmSpeed v32 Solana x402 A2A Oracle (50% OFF)
 
-- **Endpoint Base URL:** `https://onrender.com`
-- **MCP Streamable HTTP:** `https://onrender.com`
+- **Endpoint Base URL:** `https://bnb-data-engine.onrender.com`
+- **MCP Streamable HTTP:** `https://bnb-data-engine.onrender.com/mcp`
 - **One-line MCP CLI:** `npx -y github:Andrei0181/solana-ai-swarm-agent`
 - **Solana x402 Receiver:** `7B7vyaugD9XaNnkNr7z7ANAExXK2r1s8eW6c2syHcx3i`
 - **Free Sandbox Header:** `X-Demo-Key: swarm-trial-2026`
