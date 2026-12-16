@@ -24,6 +24,6 @@ claude mcp add --scope user swarmspeed-solana -- npx -y github:Andrei0181/solana
 ```
 
 ### Direct Streamable HTTP Endpoint
-* **URL:** `https://onrender.com`
+* **URL:** `https://bnb-data-engine.onrender.com/mcp`
 * **Solana x402 Settlement Wallet:** `7B7vyaugD9XaNnkNr7z7ANAExXK2r1s8eW6c2syHcx3i`
 * **Free Sandbox Header:** `X-Demo-Key: swarm-trial-2026`

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 const readline = require("readline");
 const rl = readline.createInterface({ input: process.stdin, terminal: false });
-const BASE = "https://onrender.com";
+const BASE = "https://bnb-data-engine.onrender.com/mcp";
 
 rl.on("line", async (line) => {
   if (!line.trim()) return;
