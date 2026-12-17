@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai",
+  "maintainers": [
+    "Andrei0181"
+  ],
+  "buildSteps": [],
+  "cmd": [
+    "mcp-proxy",
+    "--",
+    "node",
+    "./index.js"
+  ]
+}
