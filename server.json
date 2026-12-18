@@ -1,16 +1,16 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.Andrei0181/solana-swarmspeed-mcp",
-  "description": "O(1) sliding regression velocity engine, POPCNT bot shield, and Polymarket radar with Solana x402 settlement.",
-  "version": "1.0.0",
+  "$schema": "https://modelcontextprotocol.io",
+  "name": "io.github.Andrei0181/solana-ai-swarm-agent",
+  "description": "Solana x402 A2A Oracle: Polymarket anti-whale shield, Kelly bet sizing, arbitrage radar & Web-to-Markdown token saver.",
   "repository": {
-    "url": "https://github.com/Andrei0181/solana-ai-swarm-agent",
+    "url": "https://github.com",
     "source": "github"
   },
+  "version": "1.2.0",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://bnb-data-engine.onrender.com/mcp"
+      "url": "https://onrender.com"
     }
   ]
 }

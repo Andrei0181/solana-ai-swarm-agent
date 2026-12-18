@@ -1,6 +1,6 @@
 {
   "name": "solana-swarmspeed-mcp",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Solana x402 A2A Oracle & Prediction Market Radar MCP Server (50% OFF for AI Agents)",
   "main": "index.js",
   "bin": {
@@ -17,5 +17,6 @@
     "polymarket",
     "ai-agents"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "mcpName": "io.github.Andrei0181/solana-ai-swarm-agent"
 }
