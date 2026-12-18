@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.Andrei0181/solana-ai-swarm-agent",
-  "description": "Solana x402 A2A Oracle: Polymarket anti-whale shield, Kelly bet sizing, arbitrage radar & Web-to-Markdown token saver.",
+  "description": "Solana x402 A2A Oracle: Polymarket anti-whale shield, Kelly sizer & Web-to-Markdown.",
   "repository": {
     "url": "https://github.com/Andrei0181/solana-ai-swarm-agent",
     "source": "github"
