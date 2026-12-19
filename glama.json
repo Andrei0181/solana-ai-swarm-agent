@@ -3,11 +3,7 @@
   "maintainers": [
     "Andrei0181"
   ],
-  "buildSteps": [],
-  "cmd": [
-    "mcp-proxy",
-    "--",
-    "node",
-    "./index.js"
-  ]
+  "url": "https://onrender.com",
+  "toolsCount": 8,
+  "version": "1.3.0"
 }
