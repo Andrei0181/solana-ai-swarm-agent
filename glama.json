@@ -1,9 +1,9 @@
 {
-  "$schema": "https://glama.ai",
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
   "maintainers": [
     "Andrei0181"
   ],
-  "url": "https://onrender.com",
+  "url": "https://bnb-data-engine.onrender.com/mcp",
   "toolsCount": 8,
   "version": "1.3.0"
 }
