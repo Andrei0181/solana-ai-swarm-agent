@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.Andrei0181/robotics-cra-telemetry-mcp",
+  "name": "io.github.Andrei0181/solana-ai-swarm-agent",
   "description": "Robotics & AI x402 Oracle: ROS2 telemetry anti-spoofing, EU CRA SBOM audit & Polymarket Kelly.",
   "repository": {
     "url": "https://github.com/Andrei0181/solana-ai-swarm-agent",
