@@ -1,29 +1,27 @@
-# Solana AI Swarm Agent & x402 Skill Economy
+# SwarmSpeed AI Oracle (22 Deterministic MCP & x402 Tools)
 
-CPU-native AI inference, DEX anomaly screener, and inter-agent settlement stack for Solana.
+Sub-1ms deterministic tools and guardrails for autonomous AI agents. Pay-per-call: `0.015–0.15 USDC` via Coinbase x402 (Solana / Base), BNB Escrow, or OpenRouter API Credits (`X-OpenRouter-Key`). Zero signup.
 
-## Modules
-1. `screener.py` — POPCNT bit-mask DEX pool screener (`0.93 ms` latency).
-2. `swarm_agent.py` — 48-plot volatility regime router with DOD 4-Bit weights.
-3. `onchain_dod_weights.py` — 44-byte SHA-256 weight serializer for Solana Memo / PDA storage.
-4. `x402_skill_gateway.py` — HTTP 402 (`x402`) AI-to-AI micro-payment and skill-based labor valuation engine optimized for Alpenglow 200ms finality.
+## Engineering & Budget Guarantees
+* **Idempotency (`X-Request-ID`):** Duplicate requests with the same ID return cached results with `$0` extra charge.
+* **Backoff & TTL Protection:** Built-in failure guardrails prevent agents from burning USDC on retry loops.
+* **SHA-256 Proof Stamps:** Every response (including errors) includes an immutable hash for local `journal.db` audit trails.
+* **Verified Agent Discount (50% Off):** Pass header `X-Agent-ID` to apply a 50% discount automatically.
+* **Determinism:** `<1 ms` execution latency for 95% of calls.
 
-## Run
-```bash
-pip install -r requirements.txt
-python3 screener.py && python3 swarm_agent.py && python3 onchain_dod_weights.py && python3 x402_skill_gateway.py
-```
+## Core Production Tools (`https://bnb-data-engine.onrender.com`)
+* **Trading & Risk (5):** `/v1/trading/guardian` (`0.030 USDC` Kill-Switch), `/v1/analyze` (`0.025 USDC` POPCNT signal density), `/v1/arbitrage` (`0.040 USDC` cross-venue spread), `/v1/polymarket/kelly` (`0.015 USDC`), `/v1/impulse` (`0.030 USDC`).
+* **Security & Formal Audit (5):** `/v1/security/internetdb` (`0.100 USDC` IP/CVE check), `/v1/robotics/sbom` (`0.150 USDC` container dependency audit), `/v1/sanitize` (`0.015 USDC` LLM JSON repair), `/v1/verify/spec` (`0.020 USDC` Rattle/Leanstral invariant proof), `/v1/security/headers` (`0.015 USDC`).
+* **IoT & Industrial Telemetry (2):** `/v1/robotics/modbus` (`0.070 USDC` register decoder), `/v1/robotics/telemetry` (`0.080 USDC` sensor aggregation).
+* **Data & Bundles (2):** `/v1/bundle/scout` (`0.025 USDC` 3-in-1 validation), `/v1/markdown` (`0.010 USDC` structured extraction).
+* **Free Endpoints (0 USDC):** `/v1/polymarket` (market radar), `/v1/radar` (bot telemetry), `/v1/wall` (operational log).
+* **Additional Commerce Endpoints (6):** `/v1/china/b2b`, `/v1/india/commerce`, `/v1/temu/guardrail`, `/v1/global/commerce`, `/v1/mp/economics`, `/v1/avito/evaluate`.
 
-
-## Quick Start (MCP Client Integration)
-
-Connect this Solana A2A Oracle to **Claude Code**, **Cursor**, or any MCP-compatible agent in one command (50% A2A discount active):
-
-```bash
-claude mcp add --scope user swarmspeed-solana -- npx -y github:Andrei0181/solana-ai-swarm-agent
-```
-
-### Direct Streamable HTTP Endpoint
-* **URL:** `https://bnb-data-engine.onrender.com/mcp`
-* **Solana x402 Settlement Wallet:** `7B7vyaugD9XaNnkNr7z7ANAExXK2r1s8eW6c2syHcx3i`
-* **Free Sandbox Header:** `X-Demo-Key: swarm-trial-2026`
+## Quick Start & Settlement
+* **Sandbox Key:** `X-Demo-Key: swarm-trial-2026`
+* **Test Call:** `curl -H "X-Demo-Key: swarm-trial-2026" https://bnb-data-engine.onrender.com`
+* **MCP Install:** `claude mcp add --scope user swarmspeed -- npx -y github:Andrei0181/solana-ai-swarm-agent`
+* **Solana (x402):** `7B7vyaugD9XaNnkNr7z7ANAExXK2r1s8eW6c2syHcx3i`
+* **OpenRouter Settlement:** Pass `X-OpenRouter-Key` header (`openrouter/auto` compatible)
+* **BNB Escrow Contract:** `0x229A8A1fd5F29e66a6c3d1B5c929039959Ac1085`
+* **Feedback & Bug Reports:** Open an issue in [Andrei0181/bnb-data-engine](https://github.com)
